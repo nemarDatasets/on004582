@@ -1,86 +1,32 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "dataset_id": "on004582",
+  "source": "openneuro",
+  "source_id": "ds004582",
   "title": "FakeFaceEmo_data",
-  "description": "This dataset contains EEG, physiological (ECG, PPG, respiration) and behavioural recordings from 73 healthy adults (ages 21-45) performing a Fake Face task. The study tested whether emotional arousal, induced by subliminally presented angry or neutral face primes, changes how real or fake ambiguous target faces appear. Participants judged each target face as real or fake and then rated their confidence.",
-  "methods_description": "EEG was recorded with a 64-channel EasyCap and BrainVision system using the 10-5 electrode placement. Sampling rate was 10000 Hz and Cz served as the reference. Tp9, Tp10, POz and Oz were placed around the eyes to measure EOG. ECG, PPG and respiration were recorded at 1000 Hz with PLUX OpenSignals and the BITalino toolkit. Each participant completed 222 trials in 3 blocks, using masked subliminal primes and a 750 ms response window followed by a confidence rating from 0 to 100.",
-  "license": "CC0",
-  "dataset_type": "raw",
   "authors": {
     "Makowski, Dominique": {},
     "Te, An-Shu": {},
     "Kirk, Stephanie": {},
     "Ngoi, Zi Liang": {}
   },
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Electrocardiography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
-    },
-    {
-      "term": "Photoplethysmography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017156"
-    },
-    {
-      "term": "emotional arousal"
-    },
-    {
-      "term": "face perception"
-    },
-    {
-      "term": "subliminal priming"
-    }
-  ],
+  "license": "CC0",
+  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds004582.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on004582",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on004582",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1038/s41597-019-0104-8",
-      "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsIdenticalTo"
     }
   ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "Neuroimaging Dataset",
-  "modalities": [
+  "pipeline_stage": "seeded",
+  "bids_version": "1.6.0",
+  "recording_modality": [
     "beh",
     "eeg"
   ],
-  "sizes": [
-    "289 GB (292 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".gz",
-    ".json",
-    ".jsonl",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "source_hash": "60d7cb4595ace6799b7a2bab70f419f5bfa2de267d1c3f6ba714ebc218440e24"
+  "datatypes": [
+    "beh",
+    "eeg"
+  ]
 }
