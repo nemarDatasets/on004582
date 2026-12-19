@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "FakeFaceEmo_data",
+  "description": "This dataset contains EEG, physiological (ECG, PPG, respiration) and behavioural recordings from 73 healthy adults aged 21-45. It was collected to test whether emotional arousal affects the perceived realness of faces under ambiguity. Angry or neutral faces served as subliminal, masked primes before target faces, and participants judged each target as real or fake and then rated their confidence.",
+  "methods_description": "EEG was recorded with a 64-channel EasyCap and BrainVision system at 10000 Hz, using the 10-5 electrode placement, impedance below 12 kOhm and Cz as reference. ECG, PPG and respiration were recorded at 1000 Hz with PLUX OpenSignals and the BITalino toolkit. Each participant completed 222 trials over 3 blocks, with forward and backward masked primes, a 750 ms real/fake response window and a 0-100 confidence rating.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -10,6 +12,26 @@
     "Kirk, Stephanie": {},
     "Ngoi, Zi Liang": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "emotional arousal"
+    },
+    {
+      "term": "face perception"
+    },
+    {
+      "term": "subliminal priming"
+    },
+    {
+      "term": "physiological signals"
+    },
+    {
+      "term": "ECG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds004582.v1.0.0",
@@ -38,11 +60,11 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Neuroimaging Dataset",
   "modalities": [
     "beh",
     "eeg"
   ],
-  "resource_type_specific": "Neuroimaging Dataset",
   "sizes": [
     "294 GB (293 files)"
   ],
@@ -57,27 +79,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "This dataset contains EEG, physiological (ECG, PPG, respiration) and behavioural recordings from 73 healthy adults (ages 21-45) performing a Fake Face task. The study tested whether emotional arousal, induced by subliminally presented angry or neutral face primes, changes how real or fake ambiguous target faces appear. Participants judged each face as real or fake and rated their confidence over 222 trials in 3 blocks.",
-  "methods_description": "EEG was recorded with a 64-channel EasyCap and BrainVision system using the 10-5 electrode layout, with Cz as reference and a sampling rate of 10000 Hz. Tp9, Tp10, POz and Oz were placed around the eyes to measure EOG. ECG, PPG and respiration were recorded at 1000 Hz with PLUX OpenSignals and the BITalino toolkit. Each trial presented a forward mask, a subliminal prime, a backward mask and then a target face. Participants gave a real/fake response within 750 ms, followed by a confidence rating on a 0-100 scale.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "emotional arousal"
-    },
-    {
-      "term": "face perception"
-    },
-    {
-      "term": "subliminal priming"
-    },
-    {
-      "term": "physiological signals"
-    },
-    {
-      "term": "ECG"
-    }
-  ],
-  "source_hash": "60d7cb4595ace6799b7a2bab70f419f5bfa2de267d1c3f6ba714ebc218440e24"
+  "source_hash": "b961b295ae567123d49d6848ff8c745592d3a786fbcf4bd778ac06dc1bb293e1"
 }
