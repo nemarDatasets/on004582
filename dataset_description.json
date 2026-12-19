@@ -12,12 +12,13 @@
     "NTU-IRB-2022-187"
   ],
   "License": "CC0",
-  "DatasetDOI": "doi:10.18112/openneuro.ds004582.v1.0.0",
+  "DatasetDOI": "10.82901/nemar.on004582",
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds004582.v1.0.0",
       "URL": "https://openneuro.org/datasets/ds004582/versions/1.0.0",
       "Version": "1.0.0"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
